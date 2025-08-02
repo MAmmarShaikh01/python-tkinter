@@ -1,0 +1,5 @@
+Name: ammar | marks: 100 | grade: A+
+Name: ammar2 | marks: 80 | grade: A
+Name: amar | marks: 85 | grade: A
+Name: hasan | marks: 44 | grade: F
+Name: jj | marks: 77 | grade: B
